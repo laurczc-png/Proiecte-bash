@@ -10,3 +10,4 @@ echo "[$DATA] Disc: $DISC% | RAM folosit: ${RAM}MB" >> $LOG
 if [ $DISC -gt 80 ]; then
   echo "[$DATA] ATENTIE: Disc peste 80%!" >> $LOG
 fi
+# Script de monitorizare
